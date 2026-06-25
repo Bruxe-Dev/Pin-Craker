@@ -4,8 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b4a76f50-a965-4ce0-ab78-4c9d0b75ed62" name="Changes" comment="Finished the ultimate craker file now we are ready for VM testing">
-      <change afterPath="$PROJECT_DIR$/defense_monitor.py" afterDir="false" />
+    <list default="true" id="b4a76f50-a965-4ce0-ab78-4c9d0b75ed62" name="Changes" comment="Now done with the defense monitor lets try to run it and see what we've built and see if we actually got on to something">
+      <change afterPath="$PROJECT_DIR$/squid_game.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/uiltimate_craker_v3.py" beforeDir="false" afterPath="$PROJECT_DIR$/ultimate_craker_v3.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,18 +24,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "Bruxe-Dev"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Bruxe-Dev&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/Bruxe-Dev/Pin-Craker.git",
-    "accountId": "a3a549c4-602a-4cf4-89e4-e6c2550c790f"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Bruxe-Dev/Pin-Craker.git&quot;,
+    &quot;accountId&quot;: &quot;a3a549c4-602a-4cf4-89e4-e6c2550c790f&quot;
   }
-}]]></component>
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
 }</component>
@@ -45,16 +47,17 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master",
-    "ignore.virus.scanning.warn.message": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -102,7 +105,15 @@
       <option name="project" value="LOCAL" />
       <updated>1782326478208</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="Now done with the defense monitor lets try to run it and see what we've built and see if we actually got on to something">
+      <option name="closed" value="true" />
+      <created>1782326582585</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1782326582585</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -110,6 +121,7 @@
     <MESSAGE value="made tweo versions for my Offensive pin attacker now i am gojng to implement the defense monitor for a defensive protocol" />
     <MESSAGE value="Added a readme fiel for guidance nad now i ma going to make the last attack script version with all the required features finalized" />
     <MESSAGE value="Finished the ultimate craker file now we are ready for VM testing" />
-    <option name="LAST_COMMIT_MESSAGE" value="Finished the ultimate craker file now we are ready for VM testing" />
+    <MESSAGE value="Now done with the defense monitor lets try to run it and see what we've built and see if we actually got on to something" />
+    <option name="LAST_COMMIT_MESSAGE" value="Now done with the defense monitor lets try to run it and see what we've built and see if we actually got on to something" />
   </component>
 </project>
